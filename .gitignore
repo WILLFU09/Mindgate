@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak*
+*.lock
+plugin/hooks.json
+plugin/mcp_config.json
+plugin/rules/AGENTS.md
+plugin/skills/serena-kit/SKILL.md
+plugin/scripts/run_hook.cmd
+plugin/scripts/run_hook.sh

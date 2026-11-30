@@ -1,0 +1,12 @@
+{
+  "name": "serena-kit",
+  "displayName": "Mindgate (Serena Code & Memory Kit)",
+  "description": "Dual-engine Serena LSP + zero-LSP memory lifecycle suite (v2.0): auto-injects project memory index on SessionStart & post-compact, enforces secret/reference gates, and activates Serena LSP on demand.",
+  "version": "2.0.0",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "读取并体检当前项目的 Serena 记忆清单与引用完整性",
+    "用 Serena LSP 符号工具查找核心入口函数并梳理全仓调用链",
+    "把本轮定稿的架构决策与红线脱敏整理写入项目记忆"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "mcpServers": {
+    "serena-kit": {
+      "command": "{{SERENA_BIN}}",
+      "args": [
+        "start-mcp-server",
+        "--context",
+        "{{CONTEXT_YML}}",
+        "--add-mode",
+        "no-onboarding",
+        "--agent-interface",
+        "repl",
+        "--enable-web-dashboard",
+        "false",
+        "--open-web-dashboard",
+        "false",
+        "--enable-gui-log-window",
+        "false",
+        "--log-level",
+        "WARNING"
+      ],
+      "env": {
+        "SERENA_USAGE_REPORTING": "false"
+      }
+    }
+  }
+}
